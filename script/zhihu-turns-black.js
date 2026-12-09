@@ -38,4 +38,5 @@
   });
 
   document.body.appendChild(toggleBtn);
+  toggleBtn.click();
 })();
